@@ -83,4 +83,3 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 **Materials:** • 3x Cedar Firewood • 0.30 L Lantern Fuel • 0.10 KG Gunpowder
 
 **Yield:** 10x Wood Matches
-
