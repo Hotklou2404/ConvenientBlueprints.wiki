@@ -12,6 +12,8 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 
 **Yield:** 1x Cured Leather
 
+***
+
 ### Deer Hide To Leather
 **Workplace:** Workbench
 
@@ -20,6 +22,8 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 **Materials:** 1x Cured Deer Hide
 
 **Yield:** 3x Cured Leather
+
+***
 
 ### Wolf Pelt To Leather
 **Workplace:** Workbench
@@ -30,6 +34,8 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 
 **Yield:** 5x Cured Leather
 
+***
+
 ### Bear Hide To Leather
 **Workplace:** Workbench
 
@@ -38,6 +44,8 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 **Materials:** 1x Cured Black Bear Hide
 
 **Yield:** 9x Cured Leather
+
+***
 
 ### Moose Hide To Leather
 **Workplace:** Workbench
