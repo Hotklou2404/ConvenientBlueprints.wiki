@@ -3,5 +3,5 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 
 ## Recipes
 ### Rabbit Pelt To Leather
-#### Input
+
 
