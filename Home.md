@@ -5,4 +5,4 @@ Convenient Blueprints is a mod for The Long Dark that adds custom crafting recip
 For a list of custom recipes see [Recipes](https://github.com/Hotklou2404/ConvenientBlueprints/wiki/Recipes).
 
 # Installation
-For detailed installation instructions see [Installation](https://github.com/Hotklou2404/ConvenientBlueprints/wiki/Installation).
+For a list of installation instructions see [Installation](https://github.com/Hotklou2404/ConvenientBlueprints/wiki/Installation).
